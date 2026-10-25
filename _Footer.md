@@ -1,0 +1,1 @@
+PDF Reader Pro is free and open source under the [GPL v3](https://github.com/ahmmedrejowan/PdfReaderPro/blob/master/LICENSE). Found something wrong in this wiki? [Open an issue](https://github.com/ahmmedrejowan/PdfReaderPro/issues/new/choose) or ask in [Discussions](https://github.com/ahmmedrejowan/PdfReaderPro/discussions).
