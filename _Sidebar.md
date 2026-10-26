@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home](Home)** · **[Screenshots](Screenshots)**
 
 **Using the app**
 - [Installation](Installation)
@@ -8,6 +8,7 @@
 - [PDF Tools](PDF-Tools)
 - [Settings](Settings)
 - [Languages and Translation](Languages-and-Translation)
+- [Accessibility](Accessibility)
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Privacy](Privacy)
 

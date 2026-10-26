@@ -15,6 +15,7 @@ PDF Reader Pro is a free, open-source PDF reader for Android. It reads your PDFs
 
 | Page | What it covers |
 |------|----------------|
+| [Screenshots](Screenshots) | Every screen of the app |
 | [Installation](Installation) | Download, install, update, and verify the APK |
 | [Getting Started](Getting-Started) | Your library: recent files, favorites, folders, search and sorting |
 | [Reading PDFs](Reading-PDFs) | Navigating, zooming, scrolling, reading themes, search and auto-scroll |
@@ -22,6 +23,7 @@ PDF Reader Pro is a free, open-source PDF reader for Android. It reads your PDFs
 | [PDF Tools](PDF-Tools) | Merge, split, compress, rotate, reorder, remove pages, page numbers, watermark, lock, unlock and convert |
 | [Settings](Settings) | Every option in the Settings screen |
 | [Languages and Translation](Languages-and-Translation) | Changing the app's language and helping translate it |
+| [Accessibility](Accessibility) | TalkBack, font size and other accessibility support |
 | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common questions, known limitations and how to report a problem |
 | [Privacy](Privacy) | What the app does and doesn't do with your data |
 
