@@ -4,21 +4,23 @@
 
 ## Available languages
 
-| Language | In the app |
-|----------|-----------|
-| English | English |
-| Bengali | বাংলা |
-| Chinese Simplified | 中文 |
-| French | Français |
-| German | Deutsch |
-| Irish | Gaeilge |
-| Italian | Italiano |
-| Japanese | 日本語 |
-| Polish | Polski |
-| Portuguese | Português |
-| Russian | Русский |
-| Spanish | Español |
-| Turkish | Türkçe |
+Progress updates live from Crowdin.
+
+| Language | English name | Code | Progress | Crowdin | Contributors |
+|---|---|---|---|---|---|
+| English | English | en | Source language | [Translate](https://crowdin.com/project/pdf-reader-pro) | [@ahmmedrejowan](https://github.com/ahmmedrejowan) |
+| বাংলা | Bengali | bn | [![Bengali translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.0.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/bn) | [@ahmmedrejowan](https://github.com/ahmmedrejowan) |
+| Deutsch | German | de | [![German translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.1.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/de) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Español | Spanish | es | [![Spanish translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.2.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/es-ES) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Français | French | fr | [![French translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.3.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/fr) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Gaeilge | Irish | ga | [![Irish translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.4.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/ga-IE) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Italiano | Italian | it | [![Italian translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.5.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/it) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| 日本語 | Japanese | ja | [![Japanese translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.6.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/ja) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Polski | Polish | pl | [![Polish translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.7.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/pl) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Português | Portuguese | pt | [![Portuguese translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.8.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/pt-PT) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Русский | Russian | ru | [![Russian translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.9.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/ru) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| Türkçe | Turkish | tr | [![Turkish translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.10.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/tr) | [@4kvoodoo](https://github.com/4kvoodoo) |
+| 中文 (简体) | Chinese (Simplified) | zh | [![Chinese (Simplified) translation progress](https://img.shields.io/badge/dynamic/json?color=blue&label=&logo=crowdin&query=%24.progress.11.data.translationProgress&url=https%3A%2F%2Fbadges.awesome-crowdin.com%2Fstats-17953219-941021.json)](https://crowdin.com/project/pdf-reader-pro) | [Translate](https://crowdin.com/project/pdf-reader-pro/zh-CN) | [@ahmmedrejowan](https://github.com/ahmmedrejowan), [@Infinifar](https://github.com/Infinifar) |
 
 ## Changing the app's language
 
@@ -52,5 +54,6 @@ Ask in the [translation discussion](https://github.com/ahmmedrejowan/PdfReaderPr
 
 - `crowdin.yml` maps `app/src/main/res/values/strings.xml` to `values-<code>/strings.xml`. Crowdin syncs from the `feature` branch once a day and opens a pull request from `l10n_feature`; squash-merge it and delete the branch, and Crowdin recreates it for the next update.
 - English is owned by the repository: change source strings in code, and Crowdin picks them up.
-- To add a language: add it as a target language in Crowdin, then add its code to `AppLanguage.supported` and its plural rules to `PLURALS` in `.github/scripts/check_translations.py`.
+- To add a language: add it as a target language in Crowdin, then add its code to `AppLanguage.supported` and its plural rules to `PLURALS` in `.github/scripts/check_translations.py`. Add a row to the language table here and in every README too. The progress badges read Crowdin's stats by position (`progress.N`, alphabetical by Crowdin code), so renumber the rows after the new language.
+- Suggestions made on strings that are already approved are not exported until someone approves them. Find them in the Crowdin editor with **Advanced Filter > Translation Added After Approval**.
 - Every pull request runs `check_translations.py`, which checks each language against English: valid XML, no missing strings or plurals, matching placeholders, escaped apostrophes, and the plural forms the language needs.
